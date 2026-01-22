@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadowpeak Canyon - Wanderlust</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-globe-americas" style="color: var(--primary-base);"></i>
+                Wander<span>lust</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item">
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero -->
+    <header class="detail-hero section" style="padding-top: 100px;">
+        <div class="container animate-hidden">
+            <div class="gallery-grid">
+                <div class="gallery-main">
+                    <img src="assets/images/dest-1.jpg" alt="Main View"
+                        onerror="this.src='https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80'">
+                </div>
+                <div class="gallery-thumb">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Thumb 1">
+                </div>
+                <div class="gallery-thumb">
+                    <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Thumb 2">
+                </div>
+                <div class="gallery-thumb">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Thumb 3">
+                </div>
+            </div>
+
+            <div class="detail-header">
+                <div class="detail-title">
+                    <span class="sub-heading">Colorado, USA</span>
+                    <h1 class="heading-2" style="margin-bottom: 10px;">Shadowpeak Canyon</h1>
+                    <div class="rating">
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <i class="fas fa-star" style="color: gold;"></i>
+                        <span>(124 Reviews)</span>
+                    </div>
+                </div>
+                <div class="detail-price text-right">
+                    <span style="font-size: 1.4rem; color: var(--grey-base);">Starting from</span>
+                    <h2 class="heading-3" style="color: var(--primary-base);">$240</h2>
+                    <a href="#booking" class="btn btn-primary">Book This Trip</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Tabs & Info -->
+    <section class="section" style="padding-top: 20px;">
+        <div class="container animate-hidden">
+            <div class="detail-grid">
+
+                <!-- Left Content -->
+                <div class="detail-content">
+                    <div class="tabs-nav">
+                        <button class="tab-btn active" data-tab="overview">Overview</button>
+                        <button class="tab-btn" data-tab="itinerary">Itinerary</button>
+                        <button class="tab-btn" data-tab="food">Local Cuisine</button>
+                        <button class="tab-btn" data-tab="reviews">Reviews</button>
+                    </div>
+
+                    <div class="tab-content active" id="overview">
+                        <h3 class="heading-4">About this Destination</h3>
+                        <p>Experience the thrill of hiking through ancient trails and breathtaking views. Shadowpeak
+                            Canyon offers a unique blend of adventure and serenity. Whether you are scaling the rugged
+                            cliffs or enjoying a peaceful sunset by the river, this destination has something for
+                            everyone.</p>
+
+                        <div class="highlights">
+                            <h4>Highlights</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Guided hiking tours included</li>
+                                <li><i class="fas fa-check"></i> 5-star forest lodge accommodation</li>
+                                <li><i class="fas fa-check"></i> Professional photography session</li>
+                                <li><i class="fas fa-check"></i> Local cuisine tasting events</li>
+                            </ul>
+                        </div>
+
+                        <div class="map-preview"
+                            style="background: #eee; height: 300px; border-radius: var(--radius-lg); margin-top: 30px; display: flex; align-items: center; justify-content: center;">
+                            <p style="color: #888;"><i class="fas fa-map-marked-alt"></i> Interactive Map Loading...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Sidebar (Booking/Details) -->
+                <aside class="detail-sidebar">
+                    <div class="info-card">
+                        <h3>Trip Details</h3>
+                        <ul class="info-list">
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Duration</strong>
+                                    <span>5 Days / 4 Nights</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-user-friends"></i>
+                                <div>
+                                    <strong>Max Group Size</strong>
+                                    <span>12 People</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-calendar-alt"></i>
+                                <div>
+                                    <strong>Best Time</strong>
+                                    <span>May - September</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-plane"></i>
+                                <div>
+                                    <strong>Airport</strong>
+                                    <span>Denver Intl (DEN)</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section" style="background: var(--bg-color);">
+        <div class="container animate-hidden">
+            <div class="text-center">
+                <span class="sub-heading">Packages</span>
+                <h2 class="heading-2">Choose Your Plan</h2>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <h3>Basic</h3>
+                    <div class="price">$240 <span>/person</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Hotel Accommodation</li>
+                        <li><i class="fas fa-check"></i> Breakfast Included</li>
+                        <li><i class="fas fa-check"></i> Basic Guided Tour</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Equipment Rental</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Airport Pickup</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Select Plan</a>
+                </div>
+
+                <div class="price-card popular">
+                    <span class="badgex">Most Popular</span>
+                    <h3>Standard</h3>
+                    <div class="price">$450 <span>/person</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 4-Star Hotel</li>
+                        <li><i class="fas fa-check"></i> All Meals Included</li>
+                        <li><i class="fas fa-check"></i> Full Guided Tour</li>
+                        <li><i class="fas fa-check"></i> Equipment Rental</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Airport Pickup</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Select Plan</a>
+                </div>
+
+                <div class="price-card">
+                    <h3>Premium</h3>
+                    <div class="price">$800 <span>/person</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 5-Star Lodge</li>
+                        <li><i class="fas fa-check"></i> All Inclusive</li>
+                        <li><i class="fas fa-check"></i> Private Guide</li>
+                        <li><i class="fas fa-check"></i> Premium Equipment</li>
+                        <li><i class="fas fa-check"></i> Luxury Transport</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog / Travel Tips -->
+    <section class="section">
+        <div class="container animate-hidden">
+            <div class="text-center">
+                <span class="sub-heading">Travel Tips</span>
+                <h2 class="heading-2">Latest From The Blog</h2>
+            </div>
+
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Blog 1">
+                    </div>
+                    <div class="blog-content">
+                        <span class="date">Jul 12, 2025</span>
+                        <h4>Packing for Mountain Photography</h4>
+                        <p>Essential gear you shouldn't leave behind when capturing the peaks.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1496531693211-31c5234a5ea9?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Blog 2">
+                    </div>
+                    <div class="blog-content">
+                        <span class="date">Jun 28, 2025</span>
+                        <h4>Best Local Eats in Colorado</h4>
+                        <p>Discover the hidden culinary gems that locals love.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1476900543704-4312b78632f8?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Blog 3">
+                    </div>
+                    <div class="blog-content">
+                        <span class="date">May 15, 2025</span>
+                        <h4>Travelling on a Budget</h4>
+                        <p>How to see the world without breaking the bank.</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 20px; display: inline-block;">
+                        Wander<span>lust</span>
+                    </a>
+                    <p style="color: var(--grey-tint); opacity: 0.7; line-height: 1.6;">
+                        Your trusted partner for exploring the world's most fascinating destinations.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> help@wanderlust.com</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel St, NY</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/g_hebbron20" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Wanderlust. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

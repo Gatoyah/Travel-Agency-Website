@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Wanderlust</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-globe-americas" style="color: var(--primary-base);"></i>
+                Wander<span>lust</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="destinations.html" class="nav-link active">Destinations</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item">
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header section" style="background: var(--grey-tint); padding-top: 120px; padding-bottom: 40px;">
+        <div class="container text-center animate-hidden">
+            <span class="sub-heading">Explore</span>
+            <h1 class="heading-2">All Destinations</h1>
+            <p style="max-width: 600px; margin: 0 auto; color: var(--grey-base);">From the highest peaks to the deepest
+                oceans, find your next adventure here.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <section class="section" style="padding-top: 40px;">
+        <div class="container">
+            <div class="destinations-layout">
+
+                <!-- Filters Sidebar -->
+                <aside class="filters-sidebar animate-hidden">
+                    <div class="filter-group">
+                        <h3><i class="fas fa-search"></i> Search</h3>
+                        <div class="search-input-wrapper">
+                            <input type="text" placeholder="Search places...">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3>Continent</h3>
+                        <label class="checkbox-container">Europe
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="checkbox-container">Asia
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="checkbox-container">Africa
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                        <label class="checkbox-container">North America
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3>Price Range</h3>
+                        <input type="range" min="100" max="5000" value="2500" class="slider">
+                        <div class="price-labels">
+                            <span>$100</span>
+                            <span>$5000</span>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h3>Type</h3>
+                        <div class="tags">
+                            <span class="tag active">All</span>
+                            <span class="tag">Beach</span>
+                            <span class="tag">Mountain</span>
+                            <span class="tag">City</span>
+                            <span class="tag">Adventure</span>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Grid -->
+                <div class="destinations-content">
+                    <div class="sort-bar animate-hidden">
+                        <p>Showing <strong>6</strong> of <strong>24</strong> destinations</p>
+                        <select>
+                            <option>Sort by: Popular</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Rating</option>
+                        </select>
+                    </div>
+
+                    <div class="destination-grid" id="destinations-grid-container" style="margin-top: 20px;">
+                        <!-- Content will be populated by JS -->
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination text-center animate-hidden" style="margin-top: 60px;">
+                        <a href="#" class="page-btn active">1</a>
+                        <a href="#" class="page-btn">2</a>
+                        <a href="#" class="page-btn">3</a>
+                        <a href="#" class="page-btn"><i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 20px; display: inline-block;">
+                        Wander<span>lust</span>
+                    </a>
+                    <p style="color: var(--grey-tint); opacity: 0.7; line-height: 1.6;">
+                        Your trusted partner for exploring the world's most fascinating destinations.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> help@wanderlust.com</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 890</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Travel St, NY</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Wanderlust. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,170 @@
+const destinationsData = [
+    {
+        id: 1,
+        name: "Shadowpeak Canyon",
+        location: "Colorado, USA",
+        country: "USA",
+        continent: "North America",
+        type: "Mountain",
+        price: 240,
+        rating: 4.8,
+        reviews: 124,
+        image: "assets/images/dest-1.jpg",
+        description: "Experience the thrill of hiking through ancient trails and breathtaking views. Shadowpeak Canyon offers a unique blend of adventure and serenity. Whether you are scaling the rugged cliffs or enjoying a peaceful sunset by the river, this destination has something for everyone.",
+        highlights: [
+            "Guided hiking tours included",
+            "5-star forest lodge accommodation",
+            "Professional photography session",
+            "Local cuisine tasting events"
+        ],
+        itinerary: "Day 1: Arrival & Welcome Dinner. Day 2: Canyon Hike. Day 3: River Rafting. Day 4: Free Time. Day 5: Departure.",
+        gallery: [
+            "assets/images/dest-1.jpg",
+            "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        ]
+    },
+    {
+        id: 2,
+        name: "Crimson Rift",
+        location: "Wadi Rum, Jordan",
+        country: "Jordan",
+        continent: "Asia",
+        type: "Adventure",
+        price: 400,
+        rating: 4.9,
+        reviews: 85,
+        image: "assets/images/dest-2.jpg",
+        description: "Walk through the red sands of time in this historical desert adventure. The Crimson Rift is known for its mars-like landscape and ancient petroglyphs.",
+        highlights: [
+            "Camel Trekking",
+            "Bedouin Camp Stay",
+            "Stargazing Night",
+            "Jeep Safari"
+        ],
+        itinerary: "Day 1: Jeep Tour. Day 2: Camel Trek. Day 3: Petra Visit. Day 4: Dead Sea float.",
+        gallery: [
+            "assets/images/dest-2.jpg",
+            "https://images.unsplash.com/photo-1542295669297-4d352b042bca?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        ]
+    },
+    {
+        id: 3,
+        name: "Whispering Dunes",
+        location: "Namib Desert, Namibia",
+        country: "Namibia",
+        continent: "Africa",
+        type: "Adventure",
+        price: 300,
+        rating: 4.7,
+        reviews: 92,
+        image: "assets/images/dest-3.jpg",
+        description: "Relax by the crystal clear waters where the desert meets the ocean. A surreal landscape that offers solitude and immense beauty.",
+        highlights: [
+            "Dune Boarding",
+            "Coastal Flight",
+            "Wildlife Photography",
+            "Luxury Tent Stay"
+        ],
+        itinerary: "Day 1: Arrival. Day 2: Sossusvlei Tour. Day 3: Sandwich Harbour. Day 4: Departure.",
+        gallery: [
+            "assets/images/hinking3.jpg",
+            "assets/images/hiking.jpg",
+            "assets/images/hiking2.jpg"
+        ]
+    },
+    {
+        id: 4,
+        name: "Amalfi Coast",
+        location: "Salerno, Italy",
+        country: "Italy",
+        continent: "Europe",
+        type: "Beach",
+        price: 550,
+        rating: 4.9,
+        reviews: 200,
+        image: "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+        description: "Explore the stunning coastline of the Amalfi Coast, known for its picturesque towns, clear waters, and delicious Italian cuisine.",
+        highlights: ["Boat Tour", "Limoncello Tasting", "Positano Visit", "Historic Villa Tours"],
+        itinerary: "Day 1: Naples to Amalfi. Day 2: Positano. Day 3: Capri. Day 4: Ravello.",
+        gallery: [
+            "https://images.unsplash.com/photo-1493246507139-91e8fad9978e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1533105079780-92b9be482077?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        ]
+    },
+    {
+        id: 5,
+        name: "Swiss Alps",
+        location: "Zermatt, Switzerland",
+        country: "Switzerland",
+        continent: "Europe",
+        type: "Mountain",
+        price: 800,
+        rating: 5.0,
+        reviews: 150,
+        image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+        description: "The ultimate destination for skiing, snowboarding, and enjoying the luxury of high-altitude resorts.",
+        highlights: ["Skiing", "Matterhorn View", "Luxury Spa", "Chocolate Tasting"],
+        itinerary: "Day 1: Geneva to Zermatt. Day 2: Skiing. Day 3: Gornergrat Railway. Day 4: Spa Day.",
+        gallery: [
+            "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1548784176-589f81d898d6?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        ]
+    },
+    {
+        id: 6,
+        name: "Phi Phi Islands",
+        location: "Krabi, Thailand",
+        country: "Thailand",
+        continent: "Asia",
+        type: "Beach",
+        price: 120,
+        rating: 4.6,
+        reviews: 310,
+        image: "https://images.unsplash.com/photo-1542259671-8c8f6158cb12?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+        description: "A tropical paradise with turquoise waters, limestone cliffs, and vibrant marine life.",
+        highlights: ["Island Hopping", "Snorkeling", "Maya Bay", "Thai Cooking Class"],
+        itinerary: "Day 1: Arrival Phuket. Day 2: Phi Phi Ferry. Day 3: Snorkeling Tour. Day 4: Beach Party.",
+        gallery: [
+            "https://images.unsplash.com/photo-1542259671-8c8f6158cb12?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        ]
+    },
+    {
+        id: 7,
+        name: "Kyoto Ancient Temples",
+        location: "Kyoto, Japan",
+        country: "Japan",
+        continent: "Asia",
+        type: "City",
+        price: 350,
+        rating: 4.8,
+        reviews: 220,
+        image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
+        description: "Immerse yourself in the tranquility of ancient temples, bamboo forests, and traditional tea ceremonies.",
+        highlights: ["Fushimi Inari", "Tea Ceremony", "Arashiyama Bamboo Grove", "Gion District"],
+        itinerary: "Day 1: Arrival. Day 2: Temple Tour. Day 3: Nara Day Trip. Day 4: Departure.",
+        gallery: [
+            "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        ]
+    },
+    {
+        id: 8,
+        name: "Serengeti Safari",
+        location: "Tanzania",
+        country: "Tanzania",
+        continent: "Africa",
+        type: "Adventure",
+        price: 900,
+        rating: 4.9,
+        reviews: 75,
+        image: "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80", /* reused safari image */
+        description: "Witness the Great Migration and the Big Five in their natural habitat.",
+        highlights: ["Game Drives", "Hot Air Balloon Safari", "Masai Village", "Luxury Camping"],
+        itinerary: "Day 1: Arusha. Day 2-4: Serengeti. Day 5: Ngorongoro.",
+        gallery: [
+            "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+        ]
+    }
+];

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Explore the World</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-globe-americas" style="color: var(--primary-base);"></i>
+                Wander<span>lust</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item">
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center animate-hidden">
+            <h1 class="heading-1" style="color: white; margin-bottom: 20px;">Explore the Unseen <br>Corners of the World
+            </h1>
+            <p class="hero-text"
+                style="color: rgba(255,255,255,0.9); font-size: 2rem; margin-bottom: 40px; max-width: 700px; margin-inline: auto;">
+                Discover breathtaking destinations, curated experiences, and personalized travel itineraries just for
+                you.
+            </p>
+
+            <!-- Search Widget -->
+            <div class="search-box">
+                <div class="search-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <label>Location</label>
+                        <input type="text" placeholder="Where are you going?">
+                    </div>
+                </div>
+                <div class="search-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <div>
+                        <label>Date</label>
+                        <input type="date">
+                    </div>
+                </div>
+                <div class="search-item">
+                    <i class="fas fa-user"></i>
+                    <div>
+                        <label>Guests</label>
+                        <select>
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3+ Guests</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary search-btn"><i class="fas fa-search"></i> Explore</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Destinations -->
+    <section class="section" id="featured">
+        <div class="container">
+            <div class="section-header text-center animate-hidden">
+                <span class="sub-heading">Dream Vacation</span>
+                <h2 class="heading-2">Featured Destinations</h2>
+            </div>
+
+            <div class="destination-grid">
+                <!-- Card 1 -->
+                <div class="dest-card animate-hidden">
+                    <div class="dest-img">
+                        <img src="assets/images/dest-1.jpg" alt="Destination 1"
+                            onerror="this.src='https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80'">
+                        <span class="price-tag">$240/person</span>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Colorado, USA</span>
+                            <span><i class="fas fa-star" style="color: gold;"></i> 4.8</span>
+                        </div>
+                        <h3 class="heading-4">Shadowpeak Canyon</h3>
+                        <p>Experience the thrill of hiking through ancient trails and breathtaking views.</p>
+                        <a href="detail.html" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="dest-card animate-hidden" style="transition-delay: 100ms;">
+                    <div class="dest-img">
+                        <img src="assets/images/dest-2.jpg" alt="Destination 2"
+                            onerror="this.src='https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80'">
+                        <span class="price-tag">$400/person</span>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Jordan</span>
+                            <span><i class="fas fa-star" style="color: gold;"></i> 4.9</span>
+                        </div>
+                        <h3 class="heading-4">Crimson Rift</h3>
+                        <p>Walk through the red sands of time in this historical desert adventure.</p>
+                        <a href="detail.html" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="dest-card animate-hidden" style="transition-delay: 200ms;">
+                    <div class="dest-img">
+                        <img src="assets/images/dest-3.jpg" alt="Destination 3"
+                            onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80'">
+                        <span class="price-tag">$300/person</span>
+                    </div>
+                    <div class="dest-info">
+                        <div class="dest-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Namibia</span>
+                            <span><i class="fas fa-star" style="color: gold;"></i> 4.7</span>
+                        </div>
+                        <h3 class="heading-4">Whispering Dunes</h3>
+                        <p>Relax by the crystal clear waters where the desert meets the ocean.</p>
+                        <a href="detail.html" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section category-section" style="background-color: var(--white);">
+        <div class="container">
+            <div class="text-center animate-hidden">
+                <span class="sub-heading">Categories</span>
+                <h2 class="heading-2">Find Your Travel Type</h2>
+            </div>
+
+            <div class="category-grid">
+                <div class="cat-card animate-hidden">
+                    <div class="cat-icon"><i class="fas fa-umbrella-beach"></i></div>
+                    <h4>Beaches</h4>
+                    <p>Relaxation & Sun</p>
+                </div>
+                <div class="cat-card animate-hidden" style="transition-delay: 100ms;">
+                    <div class="cat-icon"><i class="fas fa-mountain"></i></div>
+                    <h4>Mountains</h4>
+                    <p>Hiking & Views</p>
+                </div>
+                <div class="cat-card animate-hidden" style="transition-delay: 200ms;">
+                    <div class="cat-icon"><i class="fas fa-city"></i></div>
+                    <h4>City</h4>
+                    <p>Culture & Nightlife</p>
+                </div>
+                <div class="cat-card animate-hidden" style="transition-delay: 300ms;">
+                    <div class="cat-icon"><i class="fas fa-history"></i></div>
+                    <h4>History</h4>
+                    <p>Ancient & Heritage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="section newsletter-section">
+        <div class="container text-center animate-hidden">
+            <h2 class="heading-2" style="color: white;">Subscribe to our Newsletter</h2>
+            <p style="color: rgba(255,255,255,0.8); margin-bottom: 30px;">Get the latest travel updates and special
+                offers directly to your inbox.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 20px; display: inline-block;">
+                        Wander<span>lust</span>
+                    </a>
+                    <p style="color: var(--grey-tint); opacity: 0.7; line-height: 1.6;">
+                        Your trusted partner for exploring the world's most fascinating destinations.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> gideonatoyah@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +233 25 777 0578</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ashanati region - Adum</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://x.com/g_hebbron20" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Wanderlust. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        // Homepage Search Redirect
+        const homeSearchBtn = document.querySelector('.search-btn');
+        if (homeSearchBtn) {
+            homeSearchBtn.addEventListener('click', () => {
+                const loc = document.querySelector('.search-item input[type="text"]').value;
+                if (loc) {
+                    window.location.href = `destinations.html?search=${loc}`;
+                } else {
+                    window.location.href = `destinations.html`;
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
