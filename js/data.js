@@ -19,7 +19,7 @@ const destinationsData = [
         ],
         itinerary: "Day 1: Arrival & Welcome Dinner. Day 2: Canyon Hike. Day 3: River Rafting. Day 4: Free Time. Day 5: Departure.",
         gallery: [
-            "assets/images/dest-1.jpg",
+            "https://i.pinimg.com/1200x/bf/2c/4c/bf2c4c5be8e1ace220777ee3ac418993.jpg",
             "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
             "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
         ]
@@ -44,9 +44,9 @@ const destinationsData = [
         ],
         itinerary: "Day 1: Jeep Tour. Day 2: Camel Trek. Day 3: Petra Visit. Day 4: Dead Sea float.",
         gallery: [
-            "assets/images/dest-2.jpg",
-            "https://images.unsplash.com/photo-1542295669297-4d352b042bca?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
-            "https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+            "https://i.pinimg.com/1200x/57/ae/4d/57ae4d580f37aeac6a1d4b60927b10c8.jpg",
+            "https://i.pinimg.com/1200x/30/b4/7e/30b47e25119e4ba17ce29e5874eb3212.jpg",
+            "https://i.pinimg.com/1200x/fe/14/c1/fe14c1fc48685bbcb03bceb41b7fc988.jpg"
         ]
     },
     {
@@ -69,9 +69,9 @@ const destinationsData = [
         ],
         itinerary: "Day 1: Arrival. Day 2: Sossusvlei Tour. Day 3: Sandwich Harbour. Day 4: Departure.",
         gallery: [
-            "assets/images/hinking3.jpg",
-            "assets/images/hiking.jpg",
-            "assets/images/hiking2.jpg"
+            "https://i.pinimg.com/736x/4c/d4/49/4cd4498e5ceee1d225b9c2a6c6d4573d.jpg",
+            "https://i.pinimg.com/736x/ac/66/a5/ac66a5aa088f101de1d258e375cfc911.jpg",
+            "https://i.pinimg.com/1200x/33/12/4b/33124b9d644308394ebc90cdde03ea53.jpg"
         ]
     },
     {
@@ -146,7 +146,9 @@ const destinationsData = [
         highlights: ["Fushimi Inari", "Tea Ceremony", "Arashiyama Bamboo Grove", "Gion District"],
         itinerary: "Day 1: Arrival. Day 2: Temple Tour. Day 3: Nara Day Trip. Day 4: Departure.",
         gallery: [
-            "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+            "https://i.pinimg.com/1200x/04/b9/7c/04b97cd1cdd7b94f57bffe9ae54bdffd.jpg",
+            "https://i.pinimg.com/1200x/a6/d8/c6/a6d8c698649394fdb5f2d533a21d3066.jpg",
+            "https://i.pinimg.com/1200x/78/a5/e1/78a5e10f9e621a64225e9e08b8fccac4.jpg"
         ]
     },
     {
@@ -164,7 +166,9 @@ const destinationsData = [
         highlights: ["Game Drives", "Hot Air Balloon Safari", "Masai Village", "Luxury Camping"],
         itinerary: "Day 1: Arusha. Day 2-4: Serengeti. Day 5: Ngorongoro.",
         gallery: [
-            "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+            "https://i.pinimg.com/1200x/c9/84/59/c984590dc7e9090b4a1b7d898a4eed7b.jpg",
+            "https://i.pinimg.com/736x/0f/2c/91/0f2c91388a9f32792059623d4da5bf66.jpg",
+            "https://i.pinimg.com/736x/2e/3a/f1/2e3af1eec0f5c9f47b977d0cc918a41b.jpg"
         ]
     }
 ];
